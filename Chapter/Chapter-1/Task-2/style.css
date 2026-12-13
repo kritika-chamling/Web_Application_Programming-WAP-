@@ -1,0 +1,188 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: white; /* sets background colour white*/
+}
+
+/* css for index.html page */
+.container {
+  width: 1000px;
+  margin: 40px auto;
+  display: flex;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* adds a subtle shadow effect */
+  overflow: hidden; /* ensures the contents do not overflow fromthe container */
+}
+
+/* Left contents: logo, form and buttons */
+.left-contents {
+  width: 50%;
+  padding: 50px;
+}
+
+/* Right contents: image and navigation */
+.right-contents {
+  width: 50%;
+  padding: 50px;
+  border-left: 1px solid #ddd;
+  text-align: center;
+}
+
+.logo /*for duolingo text as logo*/ {
+  color: #58cc02;
+  font-size: 55px;
+  margin-bottom: 20px;
+}
+
+h2 /*for heading*/ {
+  color: #3b5cff;
+  margin-bottom: 15px;
+}
+
+.left-contents p {
+  margin-bottom: 20px;
+}
+
+form {
+  margin-top: 20px;
+}
+
+input
+/*for form inputs*/ {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+}
+
+.buttons /*for buttons container*/ {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.buttons button /*for buttons inside the buttons container*/ {
+  background: #4a5cff;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.signup-btn /*for sign up button(creating a link styled as a button)*/ {
+  display: inline-block;
+  padding: 10px 25px;
+  font-size: 16px;
+  text-decoration: none;
+  background: white;
+  color: #4a5cff;
+  border: 1px solid #4a5cff;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.buttons button:hover,
+.signup-btn:hover /*for hover effect on buttons and sign up button*/ {
+  opacity: 0.9;
+}
+
+
+.divider /*for creating the divider line between buttons and social login*/ {
+  display: flex;
+  align-items: center;
+  margin: 30px 0;
+}
+
+.divider::before,
+.divider::after/*for creating the horizontal lines on both sides of the OR text*/ {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: #ccc;
+}
+
+.divider span /*for styling the OR text*/ {
+  padding: 0 15px;
+}
+
+.social-login /*for stacking social buttons vertically*/ {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.social-login button /*for social media login buttons*/ {
+  width: 100%;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  cursor: pointer;
+  background: white;
+  color: #4a5cff;
+  border: 1px solid #4a5cff;
+  border-radius: 8px;
+  padding: 10px 25px;
+  margin-right: 10px;
+}
+
+
+nav /*for entire navigation links*/ {
+  margin-bottom: 60px;
+}
+
+nav a /*for 'a' navigation link*/ {
+  text-decoration: none;
+  color: #555;
+  margin: 0 20px;
+}
+
+nav a:hover /*for hover effect on navigation links*/ {
+  color: #58cc02;
+}
+
+.right-contents img /*for the duolingo image*/ {
+  width: 400px;
+}
+
+
+/* css for signup.html page */
+
+.signup-box /*for the signup form container*/ {
+  width: 280px;
+  padding: 15px;
+  margin: 30px auto;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.signup-form /*for the signup form inside the signup-box*/ {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.signup-form label /*for the labels of the form inputs*/ {
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.signup-form input /*for the form inputs inside the signup form*/ {
+  padding: 8px;
+  margin-bottom: 3px;
+  cursor: pointer;
+}
+
+.signup-form input[type="submit"] /*for the submit button inside the signup form*/ {
+  margin-top: 10px;
+  background: white;
+  color: #4a5cff;
+  border: 1px solid #4a5cff;
+}
