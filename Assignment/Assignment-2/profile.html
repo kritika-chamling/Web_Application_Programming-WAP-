@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Profile (With CSS) </title>
+  </head>
+  <body>
+    <h1>Kritika Rai</h1>
+    <p>Computer Engineering Student currently learning Web Development</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#interests">Interests</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <img src="image/profile_img.jpg" width="150" />
+      <p>I am a third year Computer Engineering Student.</p>
+      <p> Visit 
+            <a href="https://www.w3schools.com" target="_blank" rel="noopener"> W3Schools</a>
+        to learn more about web development.
+      </p>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+
+      <table border="3">
+        <tr>
+          <th>Level</th>
+          <th>Institution</th>
+          <th>Year</th>
+        </tr>
+        <tr>
+          <td>Bachelor (running)</td>
+          <td>ACEM</td>
+          <td>2081-present</td>
+        </tr>
+        <tr>
+          <td>+2 Science</td>
+          <td>V.S Higher Sec. School</td>
+          <td>2079-2081</td>
+        </tr>
+        <tr>
+          <td>SEE</td>
+          <td>Sypres School</td>
+          <td>2079</td>
+        </tr>
+      </table>
+    </section>
+
+    <section id="additional">
+      <h2>Interests and Goals</h2>
+      <h3>My hobbies</h3>
+      <ul>
+        <li>Learning web</li>
+        <li>Listening to music</li>
+      </ul>
+      <h3>My goals this semester</h3>
+      <ul>
+        <li>Maintain good academic performance</li>
+        <li>Learn javascript</li>
+      </ul>
+    </section>
+    <section id="contact">
+      <h2>Contact</h2>
+
+      <form action="#" method="post">
+        <div class="Name">
+          <label for="fullname">Full Name:</label><br />
+          <input type="text" id="fullname" name="fullname" required />
+        </div>
+
+        <div class="Email">
+          <label for="email">Email:</label><br />
+          <input type="email" id="email" name="email" required />
+        </div>
+
+        <div class="Phone">
+          <label for="phone">Phone:</label><br />
+          <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" required />
+        </div>
+
+        <h3>Gender</h3>
+
+        <input type="radio" id="male" name="gender" value="Male" />
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gender" value="Female" />
+        <label for="female">Female</label>
+
+        <input type="radio" id="other" name="gender" value="Other" />
+        <label for="other">Other</label>
+
+        <h3>Interest</h3>
+
+        <input type="radio" id="web" name="interest" value="Web Development" />
+        <label for="Web Development">Web Development</label>
+
+        <input type="radio" id="ai" name="interest" value="AI" />
+        <label for="AI">AI</label>
+
+        <input type="radio" id="networks" name="interest" value="Networks" />
+        <label for="Networks">Networks</label>
+
+        <p>
+          <label for="program">Program:</label>
+          <select id="program" name="program" required>
+            <option value="">-- Select --</option>
+            <option value="computer">Computer Engineering</option>
+            <option value="electrical">Electrical Engineering</option>
+            <option value="electronics">Electronics Engineering</option>
+            <option value="civil">Civil Engineering</option>
+          </select>
+        </p>
+
+        <textarea id="msg" name="message" rows="3"></textarea><br />
+        <button type="submit">Send</button>
+      </form>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Your Name</p>
+    </footer>
+  </body>
+</html>
