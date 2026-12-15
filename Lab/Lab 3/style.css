@@ -1,0 +1,75 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: cursive; 
+  line-height: 1.6;
+  margin: 0;
+  background-color: #facef9;
+  color: rgb(34, 51, 67); /*text color*/
+}
+
+h1,h2,h3{
+    color: rgb(49, 73, 95); /*sets header text color*/
+}
+
+header {
+    background-color: #f2d2f3;
+    color:rgb(78, 81, 65);
+    text-align: center;
+    padding: 30px 20px; /*sets padding for header*/
+    
+}
+
+
+header h1{
+    color:rgb(33, 13, 13);
+}
+
+nav{
+    display: flex;
+    justify-content: center;
+    gap: 12x;
+    margin-top: 20px;
+}
+
+nav a{
+    color: white;
+    text-decoration: none; /*removes underline from links*/
+    padding: 8px 16px; /*adds padding to links*/
+    border-radius: 4px; /*adds rounded corners to links*/
+}
+
+nav a:hover{
+    background-color: #1d041e; /*changes background color on hover*/
+}
+
+main{
+    max-width: 800px; /*sets maximum width for main content*/
+    margin: 20px auto; /*centers main content*/
+    padding: 20px;
+}
+
+section{
+    margin-bottom: 30px; /*adds space between sections*/
+}
+
+.cards{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px; /*adds space between cards*/
+}
+
+article { 
+  flex: 1 1 220px; 
+  background-color: white; 
+  border: 1px solid #ccc; 
+  border-radius: 8px; 
+  padding: 16px; 
+} 
+ 
+article:hover { 
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); 
+} 
+

@@ -1,4 +1,57 @@
 * {
-  margin: 10px;
-  padding: 10px;
+  margin: 5px;
+  padding: 2px;
 }
+
+body {
+  font-family: cursive; 
+  line-height: 1.6;
+  margin: 0;
+  background-color: #fde7fd;
+  color: rgb(34, 51, 67); /*text color*/
+}
+
+h1,h2,h3{
+    color: rgb(49, 73, 95); /*sets header text color*/
+}
+
+header {
+    background-color: #f0bbf1;
+    color:rgb(78, 81, 65);
+    text-align: center;
+    padding: 30px 20px; /*sets padding for header*/
+}
+
+header h1{
+    color:rgb(33, 13, 13);
+}
+
+nav{
+    display: flex;
+    justify-content: center;
+    gap: 12x;
+    margin-top: 20px;
+}
+
+nav a{
+    color: rgb(234, 228, 228);
+    text-decoration: none; /*removes underline from links*/
+    padding: 8px 16px; /*adds padding to links*/
+    border-radius: 4px; /*adds rounded corners to links*/
+}
+
+nav a:hover{
+    background-color: #1d041e; /*changes background color on hover*/
+}
+
+body{
+    max-width: 800px; /*sets maximum width for main content*/
+    margin: 20px auto; /*centers main content*/
+    padding: 20px;
+}
+
+section{
+    margin-bottom: 30px; /*adds space between sections*/
+}
+
+#
