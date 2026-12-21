@@ -4,54 +4,117 @@
 }
 
 body {
-  font-family: cursive; 
-  line-height: 1.6;
-  margin: 0;
-  background-color: #fde7fd;
-  color: rgb(34, 51, 67); /*text color*/
-}
-
-h1,h2,h3{
-    color: rgb(49, 73, 95); /*sets header text color*/
+  font-family: cursive;
+  line-height: 1.6; /* for adding space between the lines */
+  background-color: #fceef5;
+  color: #444444;
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px;
 }
 
 header {
-    background-color: #f0bbf1;
-    color:rgb(78, 81, 65);
-    text-align: center;
-    padding: 30px 20px; /*sets padding for header*/
+  background-color: #cde7f0;
+  text-align: center;
+  padding: 30px 20px;
+  border-radius: 12px; /*for making the border rounded*/
 }
 
-header h1{
-    color:rgb(33, 13, 13);
+header h1 {
+  color: #354f66;
 }
 
-nav{
-    display: flex;
-    justify-content: center;
-    gap: 12x;
-    margin-top: 20px;
+h2,
+h3 {
+  color: #54758b;
 }
 
-nav a{
-    color: rgb(234, 228, 228);
-    text-decoration: none; /*removes underline from links*/
-    padding: 8px 16px; /*adds padding to links*/
-    border-radius: 4px; /*adds rounded corners to links*/
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 12 px;
+  margin-top: 20px;
 }
 
-nav a:hover{
-    background-color: #1d041e; /*changes background color on hover*/
+nav a {
+  color: #354f66;
+  text-decoration: none; /*removes the underline*/
+  padding: 8px 16px;
+  border-radius: 5px;
+  background-color: #ffffff;
 }
 
-body{
-    max-width: 800px; /*sets maximum width for main content*/
-    margin: 20px auto; /*centers main content*/
-    padding: 20px;
+nav a:hover {
+  background-color: #e4d4f4; /*changes background color on hover*/
 }
 
-section{
-    margin-bottom: 30px; /*adds space between sections*/
+section {
+  background-color: #ffffff;
+  border: 2px solid #d8c5e8;
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 30px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
 }
 
-#
+section h2 {
+  color: #54758b;
+  border-bottom: 2px solid #cde7f0; /*to add line below heading*/
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+}
+
+section img {
+  border-radius: 10px;
+  border: 3px solid #d8c5e8;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #ffffff;
+}
+
+th {
+  background-color: #cde7f0;
+  color: #354f66;
+}
+
+th,
+td {
+  border: 1px solid #d8c5e8; /*for adding border color inside table*/
+  padding: 10px;
+  text-align: left;
+}
+
+/* Form inputs */
+input,
+select,
+textarea {
+  border: 1px solid #d8c5e8;
+  border-radius: 5px;
+  padding: 8px;
+}
+
+/* Send button */
+button {
+  background-color: #cde7f0;
+  color: #354f66;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #d8c5e8;
+}
+
+/* Footer */
+footer {
+  background-color: #cde7f0;
+  text-align: center;
+  padding: 15px;
+  border-radius: 10px;
+  color: #354f66;
+}
