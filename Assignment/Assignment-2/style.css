@@ -3,6 +3,8 @@
   padding: 2px;
 }
 
+
+/* Setting the font, background color and text color */
 body {
   font-family: cursive;
   line-height: 1.6; /* for adding space between the lines */
@@ -13,6 +15,8 @@ body {
   padding: 20px;
 }
 
+
+/* Styling the header */
 header {
   background-color: #cde7f0;
   text-align: center;
@@ -29,6 +33,8 @@ h3 {
   color: #54758b;
 }
 
+
+/* Styling the navigation*/
 nav {
   display: flex;
   justify-content: center;
@@ -48,6 +54,8 @@ nav a:hover {
   background-color: #e4d4f4; /*changes background color on hover*/
 }
 
+
+/* Styling each section in a different box */
 section {
   background-color: #ffffff;
   border: 2px solid #d8c5e8;
@@ -64,22 +72,28 @@ section h2 {
   margin-bottom: 15px;
 }
 
+
+/* Styling the profile image */
 section img {
   border-radius: 10px;
   border: 3px solid #d8c5e8;
 }
 
+
+/* Styling the table */
 table {
   width: 100%;
   border-collapse: collapse;
   background-color: #ffffff;
 }
 
+/* table headings */
 th {
   background-color: #cde7f0;
   color: #354f66;
 }
 
+/* table rows and columns */
 th,
 td {
   border: 1px solid #d8c5e8; /*for adding border color inside table*/
@@ -87,7 +101,8 @@ td {
   text-align: left;
 }
 
-/* Form inputs */
+
+/* Stlying the form inputs */
 input,
 select,
 textarea {
@@ -96,7 +111,8 @@ textarea {
   padding: 8px;
 }
 
-/* Send button */
+
+/* Styling the send button */
 button {
   background-color: #cde7f0;
   color: #354f66;
@@ -110,7 +126,8 @@ button:hover {
   background-color: #d8c5e8;
 }
 
-/* Footer */
+
+/* Styling the footer */
 footer {
   background-color: #cde7f0;
   text-align: center;
