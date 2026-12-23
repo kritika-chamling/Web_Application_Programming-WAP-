@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MODEL</title>
+    <!-- CSS  -->
+    <style>
+      body {
+        margin: 0;
+        display: grid; /* to make grid -> arrange into rows and columns*/
+        grid-template-columns: 50% 50%; /* divides into two equal column*/
+        grid-template-rows: 50% 50%; /* divides into two equal rows*/
+        height: 100vh;
+      }
+      .quadrant {
+        color: black;
+        font-family: cursive;
+        font-size: 20px ;
+        background-color: white;
+        transition: background-color 0.3s; /* transition takes 0.3s*/
+        /* border: 1px solid black; */ /*border to seperate the quadrants*/
+        /*to display the quadrant text content on the center*/
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- JS PART -->
+    <script>
+      const colors = ["red", "blue", "green", "yellow"];
+      const msg = ["Hey👻", "Laxmii", "You goodd??", "What's up!!😎"];
+      for (let i = 0; i < 4; i++) {
+        const quad = document.createElement("div"); //creating element quad
+
+        quad.className = "quadrant"; //assigning name to the element
+
+        // When the mouse enters quadrant 
+        
+        quad.onmouseover = function () {
+          // this represents the element we are currently using and .style to modify the element's CSS
+          this.style.backgroundColor = colors[i]; //respective background color appears
+          quad.innerText = msg[i]; // displays the respective msg
+        };
+
+        // When the mouse leaves quadrant
+        quad.onmouseout = function () {
+          this.style.backgroundColor = "white"; //resets the backgrount to white
+          quad.innerText = ""; // replaces the msg with empty string
+        };
+
+        //adds the created quadrant to the body of html
+        document.body.appendChild(quad); 
+      }
+    </script>
+  </body>
+</html>

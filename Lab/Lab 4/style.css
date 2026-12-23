@@ -1,0 +1,70 @@
+* {
+  margin: 5px;
+  padding: 2px;
+}
+
+
+/* Setting the font, background color and text color */
+body {
+  font-family: cursive;
+  line-height: 1.6; /* for adding space between the lines */
+  background-color: #fceef5;
+  color: #444444;
+  max-width: 800px;
+ 
+}
+
+
+/* Styling the header */
+header {
+  background-color: #cde7f0;
+  text-align: center;
+  color: #354f66;
+ 
+}
+
+
+
+
+/* Styling the navigation*/
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 12 px;
+  margin-top: 20px;
+}
+
+nav a {
+  color: #354f66;
+  text-decoration: none; /*removes the underline*/
+  padding: 8px 16px;
+  border-radius: 5px;
+  background-color: #ffffff;
+}
+
+nav a:hover {
+  background-color: #e4d4f4; /*changes background color on hover*/
+}
+
+body.dark
+{
+  background-color: #030303;
+  color: white;
+}
+
+
+/* Styling the send button */
+button {
+  background-color: #cde7f0;
+  color: #354f66;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #d8c5e8;
+}
+
+
